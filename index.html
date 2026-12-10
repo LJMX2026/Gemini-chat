@@ -162,7 +162,8 @@
             chatHistory.push({ role: "user", parts: [{ text: text }] });
 
             try {
-                const response = await fetch(`https://googleapis.com{apiKey}`, {
+           const response = await fetch(`https://googleapis.com{apiKey}`, {
+
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({
